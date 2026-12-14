@@ -1,0 +1,11 @@
+C:\Users\33\mounriver-studio-projects\CH32H417-四相互补方波实验\CH32H417-四相互补方波实验.wvsln:
+BuildOrder=CH32H417QEU_V3F,CH32H417QEU_V5F
+-arm:${eclipse_home}\toolchain\arm-none-eabi-gcc\bin
+-build:${eclipse_home}\toolchain\Build Tools\bin
+-openocd name:openocd.exe
+-openocd path:${eclipse_home}\toolchain\OpenOCD\bin
+-rv:${eclipse_home}\toolchain\RISC-V Embedded GCC\bin
+C:\Users\33\mounriver-studio-projects\CH32H417-四相互补方波实验\V3F
+..\V3F
+C:\Users\33\mounriver-studio-projects\CH32H417-四相互补方波实验\V5F
+..\V5F

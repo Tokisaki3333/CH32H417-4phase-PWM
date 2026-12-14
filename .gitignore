@@ -1,0 +1,23 @@
+# MounRiver Studio / Eclipse build outputs
+V3F/obj/
+V5F/obj/
+*.o
+*.d
+*.elf
+*.bin
+*.hex
+*.map
+*.lst
+*.a
+*.wvo
+*.wvproj
+!V3F/CH32H417QEU_V3F.wvproj
+!V5F/CH32H417QEU_V5F.wvproj
+
+# IDE / OS temporary files
+.settings/
+.metadata/
+*.bak
+*~
+Thumbs.db
+Desktop.ini
